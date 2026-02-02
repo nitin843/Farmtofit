@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Farm to Fit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index22.html" class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Farm<span class="highlight">to</span>Fit</span>
+                </a>
+            </div>
+            
+            <div class="sidebar-user">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="User">
+                <div class="sidebar-user-info">
+                    <h4 id="userName">John Doe</h4>
+                    <span>Premium Member</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <a href="#" class="active"><i class="fas fa-home"></i><span>Dashboard</span></a>
+                    <a href="#"><i class="fas fa-utensils"></i><span>Meal Plans</span></a>
+                    <a href="#"><i class="fas fa-apple-alt"></i><span>Nutrition</span></a>
+                    <a href="#"><i class="fas fa-dumbbell"></i><span>Fitness</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Health</div>
+                    <a href="#"><i class="fas fa-chart-line"></i><span>Progress</span></a>
+                    <a href="#"><i class="fas fa-weight"></i><span>Weight Tracker</span></a>
+                    <a href="#"><i class="fas fa-heartbeat"></i><span>Health Goals</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Support</div>
+                    <a href="#"><i class="fas fa-user-md"></i><span>My Nutritionist</span></a>
+                    <a href="#"><i class="fas fa-comments"></i><span>Messages</span></a>
+                    <a href="#"><i class="fas fa-calendar"></i><span>Appointments</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Account</div>
+                    <a href="#"><i class="fas fa-cog"></i><span>Settings</span></a>
+                    <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+                </div>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="dashboard-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for meals, recipes, nutritionists...">
+                </div>
+                <div class="dashboard-actions">
+                    <div class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="message-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span class="badge">5</span>
+                    </div>
+                    <div class="user-dropdown">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="User">
+                        <span id="headerUserName">John</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h1 class="page-title">Welcome back, <span id="welcomeName">John</span>! 👋</h1>
+                
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>1,850</h4>
+                            <p>Calories Today</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fas fa-glass-water"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>6 / 8</h4>
+                            <p>Water Glasses</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fas fa-walking"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>8,245</h4>
+                            <p>Steps Today</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <i class="fas fa-weight"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>-2.5 kg</h4>
+                            <p>Weight Progress</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <div class="quick-action">
+                        <i class="fas fa-plus-circle"></i>
+                        <h4>Log Meal</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-tint"></i>
+                        <h4>Add Water</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-dumbbell"></i>
+                        <h4>Log Exercise</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-weight"></i>
+                        <h4>Update Weight</h4>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Grid -->
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 30px;">
+                    <!-- Today's Meal Plan -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Today's Meal Plan</h3>
+                            <a href="#" class="btn btn-sm btn-outline">View All</a>
+                        </div>
+                        <div class="card-body">
+                            <div style="display: flex; flex-direction: column; gap: 20px;">
+                                <div style="display: flex; align-items: center; gap: 20px; padding: 15px; background: #f8fffe; border-radius: 10px;">
+                                    <div style="width: 60px; height: 60px; background: rgba(46, 204, 113, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-sun" style="color: #f39c12; font-size: 1.5rem;"></i>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Breakfast</h4>
+                                        <p style="color: #777; font-size: 0.9rem;">Oatmeal with Fresh Berries & Nuts</p>
+                                    </div>
+                                    <div style="text-align: right;">
+                                        <span style="color: #2ecc71; font-weight: 600;">450 cal</span>
+                                        <p style="color: #777; font-size: 0.8rem;">7:30 AM</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; align-items: center; gap: 20px; padding: 15px; background: #f8fffe; border-radius: 10px;">
+                                    <div style="width: 60px; height: 60px; background: rgba(46, 204, 113, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-cloud-sun" style="color: #3498db; font-size: 1.5rem;"></i>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Lunch</h4>
+                                        <p style="color: #777; font-size: 0.9rem;">Grilled Chicken Salad with Quinoa</p>
+                                    </div>
+                                    <div style="text-align: right;">
+                                        <span style="color: #2ecc71; font-weight: 600;">620 cal</span>
+                                        <p style="color: #777; font-size: 0.8rem;">12:30 PM</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; align-items: center; gap: 20px; padding: 15px; background: #f8fffe; border-radius: 10px;">
+                                    <div style="width: 60px; height: 60px; background: rgba(46, 204, 113, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-apple-alt" style="color: #e74c3c; font-size: 1.5rem;"></i>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Snack</h4>
+                                        <p style="color: #777; font-size: 0.9rem;">Greek Yogurt with Honey</p>
+                                    </div>
+                                    <div style="text-align: right;">
+                                        <span style="color: #2ecc71; font-weight: 600;">180 cal</span>
+                                        <p style="color: #777; font-size: 0.8rem;">4:00 PM</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; align-items: center; gap: 20px; padding: 15px; background: #f8fffe; border-radius: 10px;">
+                                    <div style="width: 60px; height: 60px; background: rgba(46, 204, 113, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-moon" style="color: #9b59b6; font-size: 1.5rem;"></i>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Dinner</h4>
+                                        <p style="color: #777; font-size: 0.9rem;">Salmon with Roasted Vegetables</p>
+                                    </div>
+                                    <div style="text-align: right;">
+                                        <span style="color: #2ecc71; font-weight: 600;">600 cal</span>
+                                        <p style="color: #777; font-size: 0.8rem;">7:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- My Nutritionist -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>My Nutritionist</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="profile-card" style="padding: 20px;">
+                                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200" alt="Nutritionist" class="profile-avatar" style="width: 100px; height: 100px;">
+                                <h4 class="profile-name" style="font-size: 1.2rem;">Dr. Sarah Johnson</h4>
+                                <p class="profile-role">Certified Nutritionist</p>
+                                <div style="display: flex; justify-content: center; gap: 5px; margin-bottom: 20px;">
+                                    <i class="fas fa-star" style="color: #f1c40f;"></i>
+                                    <i class="fas fa-star" style="color: #f1c40f;"></i>
+                                    <i class="fas fa-star" style="color: #f1c40f;"></i>
+                                    <i class="fas fa-star" style="color: #f1c40f;"></i>
+                                    <i class="fas fa-star" style="color: #f1c40f;"></i>
+                                    <span style="color: #777; margin-left: 5px;">5.0</span>
+                                </div>
+                                <div style="display: flex; gap: 10px; justify-content: center;">
+                                    <a href="#" class="btn btn-primary btn-sm">Message</a>
+                                    <a href="#" class="btn btn-outline btn-sm">Schedule</a>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #f0f0f0;">
+                                <h5 style="margin-bottom: 15px;">Next Appointment</h5>
+                                <div style="background: rgba(46, 204, 113, 0.1); padding: 15px; border-radius: 10px; text-align: center;">
+                                    <p style="font-weight: 600; color: #2ecc71;">February 5, 2026</p>
+                                    <p style="color: #777; font-size: 0.9rem;">10:00 AM - Video Call</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Progress Chart -->
+                <div class="dashboard-card" style="margin-top: 30px;">
+                    <div class="card-header">
+                        <h3>Weekly Progress</h3>
+                        <div style="display: flex; gap: 10px;">
+                            <button class="btn btn-sm btn-primary">Weight</button>
+                            <button class="btn btn-sm btn-outline">Calories</button>
+                            <button class="btn btn-sm btn-outline">Exercise</button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <p><i class="fas fa-chart-line" style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+                            Interactive Chart Placeholder<br>
+                            <small>Connect with Chart.js or similar library for real charts</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

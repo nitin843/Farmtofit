@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Farm to Fit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index22.html" class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Farm<span class="highlight">to</span>Fit</span>
+                </a>
+            </div>
+            
+            <div class="sidebar-user">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100" alt="Admin">
+                <div class="sidebar-user-info">
+                    <h4 id="adminName">Admin User</h4>
+                    <span>System Administrator</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <a href="#" class="active"><i class="fas fa-home"></i><span>Dashboard</span></a>
+                    <a href="#"><i class="fas fa-chart-line"></i><span>Analytics</span></a>
+                    <a href="#"><i class="fas fa-chart-pie"></i><span>Reports</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">User Management</div>
+                    <a href="#"><i class="fas fa-users"></i><span>All Users</span></a>
+                    <a href="#"><i class="fas fa-user-md"></i><span>Nutritionists</span></a>
+                    <a href="#"><i class="fas fa-user-check"></i><span>Verifications</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Content</div>
+                    <a href="#"><i class="fas fa-utensils"></i><span>Meal Plans</span></a>
+                    <a href="#"><i class="fas fa-book"></i><span>Recipes</span></a>
+                    <a href="#"><i class="fas fa-newspaper"></i><span>Blog Posts</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Business</div>
+                    <a href="#"><i class="fas fa-credit-card"></i><span>Subscriptions</span></a>
+                    <a href="#"><i class="fas fa-dollar-sign"></i><span>Revenue</span></a>
+                    <a href="#"><i class="fas fa-ticket-alt"></i><span>Promo Codes</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">System</div>
+                    <a href="#"><i class="fas fa-cog"></i><span>Settings</span></a>
+                    <a href="#"><i class="fas fa-bell"></i><span>Notifications</span></a>
+                    <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+                </div>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="dashboard-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search users, nutritionists, reports...">
+                </div>
+                <div class="dashboard-actions">
+                    <div class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">15</span>
+                    </div>
+                    <div class="message-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span class="badge">8</span>
+                    </div>
+                    <div class="user-dropdown">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100" alt="Admin">
+                        <span>Admin</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h1 class="page-title">Admin Dashboard 🛡️</h1>
+                
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>12,458</h4>
+                            <p>Total Users</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>$284,500</h4>
+                            <p>Monthly Revenue</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>8,923</h4>
+                            <p>Premium Members</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <div class="quick-action">
+                        <i class="fas fa-user-plus"></i>
+                        <h4>Add User</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-user-md"></i>
+                        <h4>Verify Nutritionist</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-file-export"></i>
+                        <h4>Export Report</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-bullhorn"></i>
+                        <h4>Send Broadcast</h4>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Grid -->
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 30px;">
+                    <!-- Recent Users -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Recent Users</h3>
+                            <a href="#" class="btn btn-sm btn-outline">View All</a>
+                        </div>
+                        <div class="card-body">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>User</th>
+                                        <th>Email</th>
+                                        <th>Plan</th>
+                                        <th>Joined</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50" alt="User">
+                                                <span>John Doe</span>
+                                            </div>
+                                        </td>
+                                        <td>john@email.com</td>
+                                        <td>Premium</td>
+                                        <td>Jan 30, 2026</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-eye"></i></div>
+                                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50" alt="User">
+                                                <span>Emily Brown</span>
+                                            </div>
+                                        </td>
+                                        <td>emily@email.com</td>
+                                        <td>Ultimate</td>
+                                        <td>Jan 29, 2026</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-eye"></i></div>
+                                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50" alt="User">
+                                                <span>Mike Wilson</span>
+                                            </div>
+                                        </td>
+                                        <td>mike@email.com</td>
+                                        <td>Basic</td>
+                                        <td>Jan 28, 2026</td>
+                                        <td><span class="status-badge pending">Pending</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-eye"></i></div>
+                                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50" alt="User">
+                                                <span>Sarah Davis</span>
+                                            </div>
+                                        </td>
+                                        <td>sarah@email.com</td>
+                                        <td>Premium</td>
+                                        <td>Jan 27, 2026</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-eye"></i></div>
+                                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Pending Verifications -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Pending Verifications</h3>
+                            <span class="badge" style="position: static; background: #f39c12;">5</span>
+                        </div>
+                        <div class="card-body">
+                            <div style="display: flex; flex-direction: column; gap: 15px;">
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #fff9e6; border-radius: 10px; border-left: 4px solid #f39c12;">
+                                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=50" alt="Nutritionist" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <h4 style="font-size: 0.95rem; margin-bottom: 3px;">Dr. Amanda Lee</h4>
+                                        <p style="font-size: 0.8rem; color: #777;">Registered Dietitian</p>
+                                        <p style="font-size: 0.75rem; color: #999;">Applied: Jan 30, 2026</p>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; gap: 5px;">
+                                        <button class="btn btn-sm btn-primary" style="padding: 5px 15px;">Verify</button>
+                                        <button class="btn btn-sm btn-outline" style="padding: 5px 15px;">View</button>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #fff9e6; border-radius: 10px; border-left: 4px solid #f39c12;">
+                                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=50" alt="Nutritionist" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <h4 style="font-size: 0.95rem; margin-bottom: 3px;">Dr. James Chen</h4>
+                                        <p style="font-size: 0.8rem; color: #777;">Sports Nutritionist</p>
+                                        <p style="font-size: 0.75rem; color: #999;">Applied: Jan 29, 2026</p>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; gap: 5px;">
+                                        <button class="btn btn-sm btn-primary" style="padding: 5px 15px;">Verify</button>
+                                        <button class="btn btn-sm btn-outline" style="padding: 5px 15px;">View</button>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #fff9e6; border-radius: 10px; border-left: 4px solid #f39c12;">
+                                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=50" alt="Nutritionist" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <h4 style="font-size: 0.95rem; margin-bottom: 3px;">Dr. Lisa Park</h4>
+                                        <p style="font-size: 0.8rem; color: #777;">Clinical Nutritionist</p>
+                                        <p style="font-size: 0.75rem; color: #999;">Applied: Jan 28, 2026</p>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; gap: 5px;">
+                                        <button class="btn btn-sm btn-primary" style="padding: 5px 15px;">Verify</button>
+                                        <button class="btn btn-sm btn-outline" style="padding: 5px 15px;">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Analytics Row -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;">
+                    <!-- Revenue Chart -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Revenue Overview</h3>
+                            <select style="padding: 8px 15px; border: 1px solid #e0e0e0; border-radius: 8px; font-family: inherit;">
+                                <option>Last 7 Days</option>
+                                <option>Last 30 Days</option>
+                                <option>Last 3 Months</option>
+                                <option>Last Year</option>
+                            </select>
+                        </div>
+                        <div class="card-body">
+                            <div class="chart-container">
+                                <p><i class="fas fa-chart-bar" style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+                                Revenue Chart Placeholder<br>
+                                <small>Connect with Chart.js for real charts</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- User Growth -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>User Growth</h3>
+                            <select style="padding: 8px 15px; border: 1px solid #e0e0e0; border-radius: 8px; font-family: inherit;">
+                                <option>Last 7 Days</option>
+                                <option>Last 30 Days</option>
+                                <option>Last 3 Months</option>
+                                <option>Last Year</option>
+                            </select>
+                        </div>
+                        <div class="card-body">
+                            <div class="chart-container">
+                                <p><i class="fas fa-chart-area" style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+                                User Growth Chart Placeholder<br>
+                                <small>Connect with Chart.js for real charts</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Subscription Distribution -->
+                <div class="dashboard-card" style="margin-top: 30px;">
+                    <div class="card-header">
+                        <h3>Subscription Distribution</h3>
+                    </div>
+                    <div class="card-body">
+                        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;">
+                            <div style="text-align: center; padding: 30px; background: #f8f9fa; border-radius: 12px;">
+                                <h2 style="font-size: 2.5rem; color: #95a5a6; margin-bottom: 10px;">3,535</h2>
+                                <p style="color: #777; margin-bottom: 15px;">Free Users</p>
+                                <div style="height: 8px; background: #e0e0e0; border-radius: 10px;">
+                                    <div style="width: 28%; height: 100%; background: #95a5a6; border-radius: 10px;"></div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 10px;">28% of total</p>
+                            </div>
+                            <div style="text-align: center; padding: 30px; background: #f0faf6; border-radius: 12px;">
+                                <h2 style="font-size: 2.5rem; color: #2ecc71; margin-bottom: 10px;">4,521</h2>
+                                <p style="color: #777; margin-bottom: 15px;">Basic Plan</p>
+                                <div style="height: 8px; background: #e0e0e0; border-radius: 10px;">
+                                    <div style="width: 36%; height: 100%; background: #2ecc71; border-radius: 10px;"></div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 10px;">36% of total</p>
+                            </div>
+                            <div style="text-align: center; padding: 30px; background: #ebf5fb; border-radius: 12px;">
+                                <h2 style="font-size: 2.5rem; color: #3498db; margin-bottom: 10px;">2,890</h2>
+                                <p style="color: #777; margin-bottom: 15px;">Premium Plan</p>
+                                <div style="height: 8px; background: #e0e0e0; border-radius: 10px;">
+                                    <div style="width: 23%; height: 100%; background: #3498db; border-radius: 10px;"></div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 10px;">23% of total</p>
+                            </div>
+                            <div style="text-align: center; padding: 30px; background: #fdf2e9; border-radius: 12px;">
+                                <h2 style="font-size: 2.5rem; color: #e67e22; margin-bottom: 10px;">1,512</h2>
+                                <p style="color: #777; margin-bottom: 15px;">Ultimate Plan</p>
+                                <div style="height: 8px; background: #e0e0e0; border-radius: 10px;">
+                                    <div style="width: 12%; height: 100%; background: #e67e22; border-radius: 10px;"></div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 10px;">12% of total</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

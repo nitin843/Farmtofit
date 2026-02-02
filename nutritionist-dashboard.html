@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritionist Dashboard - Farm to Fit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index22.html" class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Farm<span class="highlight">to</span>Fit</span>
+                </a>
+            </div>
+            
+            <div class="sidebar-user">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=100" alt="Nutritionist">
+                <div class="sidebar-user-info">
+                    <h4 id="nutritionistName">Dr. Suraj Raj</h4>
+                    <span>Nutritionist</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <a href="#" class="active"><i class="fas fa-home"></i><span>Dashboard</span></a>
+                    <a href="#"><i class="fas fa-users"></i><span>My Clients</span></a>
+                    <a href="#"><i class="fas fa-calendar-alt"></i><span>Appointments</span></a>
+                    <a href="#"><i class="fas fa-comments"></i><span>Messages</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Services</div>
+                    <a href="#"><i class="fas fa-utensils"></i><span>Meal Plans</span></a>
+                    <a href="#"><i class="fas fa-book"></i><span>Recipes</span></a>
+                    <a href="#"><i class="fas fa-chart-bar"></i><span>Client Progress</span></a>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">Account</div>
+                    <a href="#"><i class="fas fa-user"></i><span>Profile</span></a>
+                    <a href="#"><i class="fas fa-cog"></i><span>Settings</span></a>
+                    <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+                </div>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="dashboard-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search clients, appointments...">
+                </div>
+                <div class="dashboard-actions">
+                    <div class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">7</span>
+                    </div>
+                    <div class="message-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span class="badge">12</span>
+                    </div>
+                    <div class="user-dropdown">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=100" alt="Nutritionist">
+                        <span>Dr. </span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h1 class="page-title">Nutritionist Dashboard 🥗</h1>
+                
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>48</h4>
+                            <p>Active Clients</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>12</h4>
+                            <p>Today's Appointments</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>156</h4>
+                            <p>Meal Plans Created</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>4.9</h4>
+                            <p>Average Rating</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <div class="quick-action">
+                        <i class="fas fa-user-plus"></i>
+                        <h4>New Client</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-clipboard-list"></i>
+                        <h4>Create Meal Plan</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-calendar-plus"></i>
+                        <h4>Schedule Call</h4>
+                    </div>
+                    <div class="quick-action">
+                        <i class="fas fa-file-medical"></i>
+                        <h4>Health Report</h4>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Grid -->
+                <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px;">
+                    <!-- Today's Appointments -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Today's Appointments</h3>
+                            <a href="#" class="btn btn-sm btn-outline">View All</a>
+                        </div>
+                        <div class="card-body">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Client</th>
+                                        <th>Time</th>
+                                        <th>Type</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50" alt="Client">
+                                                <span>John Doe</span>
+                                            </div>
+                                        </td>
+                                        <td>9:00 AM</td>
+                                        <td>Video Call</td>
+                                        <td><span class="status-badge active">Confirmed</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-video"></i></div>
+                                                <div class="action-btn"><i class="fas fa-ellipsis-v"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50" alt="Client">
+                                                <span>Emily Brown</span>
+                                            </div>
+                                        </td>
+                                        <td>10:30 AM</td>
+                                        <td>In-Person</td>
+                                        <td><span class="status-badge active">Confirmed</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-eye"></i></div>
+                                                <div class="action-btn"><i class="fas fa-ellipsis-v"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50" alt="Client">
+                                                <span>Nabin</span>
+                                            </div>
+                                        </td>
+                                        <td>2:00 PM</td>
+                                        <td>Video Call</td>
+                                        <td><span class="status-badge pending">Pending</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-video"></i></div>
+                                                <div class="action-btn"><i class="fas fa-ellipsis-v"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="user-cell">
+                                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50" alt="Client">
+                                                <span>Neha</span>
+                                            </div>
+                                        </td>
+                                        <td>4:30 PM</td>
+                                        <td>Phone Call</td>
+                                        <td><span class="status-badge active">Confirmed</span></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="action-btn"><i class="fas fa-phone"></i></div>
+                                                <div class="action-btn"><i class="fas fa-ellipsis-v"></i></div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Recent Messages -->
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Recent Messages</h3>
+                            <a href="#" class="btn btn-sm btn-outline">View All</a>
+                        </div>
+                        <div class="card-body">
+                            <div style="display: flex; flex-direction: column; gap: 15px;">
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #f8fffe; border-radius: 10px; cursor: pointer;">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50" alt="User" style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                            <h4 style="font-size: 0.95rem;">Aadarsha</h4>
+                                            <span style="font-size: 0.8rem; color: #777;">2 min ago</span>
+                                        </div>
+                                        <p style="font-size: 0.85rem; color: #777;">Hi Dr. Suraj, I have a question about my meal plan...</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #f8fffe; border-radius: 10px; cursor: pointer;">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50" alt="User" style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                            <h4 style="font-size: 0.95rem;">Ram Bahadur</h4>
+                                            <span style="font-size: 0.8rem; color: #777;">15 min ago</span>
+                                        </div>
+                                        <p style="font-size: 0.85rem; color: #777;">Thank you for the updated diet plan! I love it.</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #f8fffe; border-radius: 10px; cursor: pointer;">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50" alt="User" style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                            <h4 style="font-size: 0.95rem;">Nabin</h4>
+                                            <span style="font-size: 0.8rem; color: #777;">1 hour ago</span>
+                                        </div>
+                                        <p style="font-size: 0.85rem; color: #777;">Can we reschedule our appointment to next week?</p>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: flex; gap: 15px; padding: 15px; background: #f8fffe; border-radius: 10px; cursor: pointer;">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50" alt="User" style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover;">
+                                    <div style="flex: 1;">
+                                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                            <h4 style="font-size: 0.95rem;">Neha</h4>
+                                            <span style="font-size: 0.8rem; color: #777;">2 hours ago</span>
+                                        </div>
+                                        <p style="font-size: 0.85rem; color: #777;">I've reached my weight goal! Thank you so much!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Client Progress Overview -->
+                <div class="dashboard-card" style="margin-top: 30px;">
+                    <div class="card-header">
+                        <h3>Client Progress Overview</h3>
+                        <a href="#" class="btn btn-sm btn-outline">Detailed Report</a>
+                    </div>
+                    <div class="card-body">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Client</th>
+                                    <th>Plan</th>
+                                    <th>Start Date</th>
+                                    <th>Goal</th>
+                                    <th>Progress</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50" alt="Client">
+                                            <span>Sunil</span>
+                                        </div>
+                                    </td>
+                                    <td>Weight Loss</td>
+                                    <td>Jan 15, 2026</td>
+                                    <td>-10 kg</td>
+                                    <td>
+                                        <div style="background: #e0e0e0; border-radius: 10px; height: 8px; width: 100px;">
+                                            <div style="background: #2ecc71; border-radius: 10px; height: 100%; width: 65%;"></div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-badge active">On Track</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50" alt="Client">
+                                            <span>Ram Bahadur</span>
+                                        </div>
+                                    </td>
+                                    <td>Muscle Gain</td>
+                                    <td>Dec 1, 2025</td>
+                                    <td>+5 kg lean</td>
+                                    <td>
+                                        <div style="background: #e0e0e0; border-radius: 10px; height: 8px; width: 100px;">
+                                            <div style="background: #2ecc71; border-radius: 10px; height: 100%; width: 80%;"></div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-badge active">Excellent</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-cell">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50" alt="Client">
+                                            <span>Nabin</span>
+                                        </div>
+                                    </td>
+                                    <td>Diabetes Care</td>
+                                    <td>Jan 5, 2026</td>
+                                    <td>Blood Sugar Control</td>
+                                    <td>
+                                        <div style="background: #e0e0e0; border-radius: 10px; height: 8px; width: 100px;">
+                                            <div style="background: #f39c12; border-radius: 10px; height: 100%; width: 45%;"></div>
+                                        </div>
+                                    </td>
+                                    <td><span class="status-badge pending">Needs Attention</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

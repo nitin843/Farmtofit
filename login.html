@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Farm to Fit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="auth-left">
+                <h2>Welcome Back!</h2>
+                <p>Login to access your personalized health journey with Farm to Fit.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Track your nutrition goals</li>
+                    <li><i class="fas fa-check-circle"></i> Access meal plans & recipes</li>
+                    <li><i class="fas fa-check-circle"></i> Connect with your nutritionist</li>
+                    <li><i class="fas fa-check-circle"></i> Monitor your progress</li>
+                </ul>
+            </div>
+            <div class="auth-right">
+                <div class="auth-header">
+                    <a href="index22.html" class="logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Farm<span class="highlight">to</span>Fit</span>
+                    </a>
+                    <h3>Sign In</h3>
+                    <p>Choose your role and login to continue</p>
+                </div>
+                
+                <div class="role-selector">
+                    <div class="role-option active" data-role="user">
+                        <i class="fas fa-user"></i>
+                        <h4>User</h4>
+                    </div>
+                    <div class="role-option" data-role="nutritionist">
+                        <i class="fas fa-user-md"></i>
+                        <h4>Nutritionist</h4>
+                    </div>
+                    <div class="role-option" data-role="admin">
+                        <i class="fas fa-user-shield"></i>
+                        <h4>Admin</h4>
+                    </div>
+                </div>
+                
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg">Sign In</button>
+                </form>
+                
+                <div class="auth-divider">
+                    <span>or continue with</span>
+                </div>
+                
+                <div class="social-auth">
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-apple"></i></a>
+                </div>
+                
+                <div class="auth-footer">
+                    <p>Don't have an account? <a href="register.html">Sign Up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="auth.js"></script>
+</body>
+</html>
